@@ -1,0 +1,12 @@
+﻿---25-9-2025--
+---IMPORT / EXPORT ----
+CREATE TABLE simple(
+a integer,
+b integer,
+c integer);
+
+SELECT * FROM simple;
+SELECT * FROM simple;
+SELECT * FROM simple;
+
+
